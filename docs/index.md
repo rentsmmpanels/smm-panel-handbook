@@ -1,6 +1,6 @@
 ---
-title: SMM panel operations handbook
-description: Practical notes for running an SMM panel day to day: provider failover, deposit fraud checks and reseller price tiers.
+title: "SMM panel operations handbook"
+description: "Practical notes for running an SMM panel day to day: provider failover, deposit fraud checks and reseller price tiers."
 ---
 
 # SMM panel operations handbook

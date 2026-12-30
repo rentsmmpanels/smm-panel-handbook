@@ -1,6 +1,6 @@
 ---
-title: Deposit fraud checks
-description: Signals to check before a new SMM panel balance turns into orders, and the records to keep in case of a chargeback.
+title: "Deposit fraud checks"
+description: "Signals to check before a new SMM panel balance turns into orders, and the records to keep in case of a chargeback."
 ---
 
 # Deposit fraud checks

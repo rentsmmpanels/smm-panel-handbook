@@ -1,6 +1,6 @@
 ---
-title: Provider failover
-description: How to spot a failing SMM provider early and move new orders to a backup provider without double delivery or double cost.
+title: "Provider failover"
+description: "How to spot a failing SMM provider early and move new orders to a backup provider without double delivery or double cost."
 ---
 
 # Provider failover

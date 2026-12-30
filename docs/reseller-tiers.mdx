@@ -1,6 +1,6 @@
 ---
-title: Reseller price tiers
-description: How to give resellers and child panels lower SMM service prices while keeping a margin floor that covers fees and refunds.
+title: "Reseller price tiers"
+description: "How to give resellers and child panels lower SMM service prices while keeping a margin floor that covers fees and refunds."
 ---
 
 # Reseller price tiers
